@@ -1,6 +1,6 @@
 # Interacting electrons in silicon quantum interconnects
 
-Figure files for the Physical Review B "Interacting electrons in Silicon Quantum Interconnects" by Anantha S. Rao et al.
+Figure files for the Physical Review B "Interacting electrons in Silicon Quantum Interconnects" by Rao et al.
 
 If the paper and code was useful, please cite at
 
